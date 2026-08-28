@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409291421949",
+    "project_id": "app-bocks-59394",
+    "storage_bucket": "app-bocks-59394.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409291421949:android:f2a4ea7184ef7dd9122694",
+        "android_client_info": {
+          "package_name": "com.example.app_bocks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcF331DP-EkOwgfV0lVY5mtXA_gUBKlBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
