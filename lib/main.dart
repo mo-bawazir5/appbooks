@@ -72,8 +72,3 @@ class HomeBinding extends Bindings {
   }
 }
 
-//do Getmaterial instad MaterialApp
-//ارجع من دقيقه 19 في شي ناقص 
-//حق ملف الكولور والتيم انسخه من كود حقه 
-//وانسخ حق صفحه ويلكم ن الكود 
-//حق المودل جيبه من الكود حقه 
